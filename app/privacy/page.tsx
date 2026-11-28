@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import LegalPage from "../components/LegalPage";
-import { SUPPORT_EMAIL } from "../lib/site";
+import { PRIVACY_UPDATED, SUPPORT_EMAIL } from "../lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy · Finzz",
@@ -15,6 +15,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
+      updated={PRIVACY_UPDATED}
       intro={
         <p>
           This policy explains how Finzz (&ldquo;we&rdquo;) handles your
@@ -55,6 +56,14 @@ export default function PrivacyPage() {
                 days) for capacity and abuse protection.
               </li>
               <li>
+                If you turn on Find friends from your contacts: the phone
+                numbers in your contacts, sent only to check which of them use
+                Finzz. They are compared in memory and not stored, and contact
+                names never leave your phone. It&apos;s optional, and you can
+                turn it off in the app or remove the permission in Android
+                Settings.
+              </li>
+              <li>
                 IP addresses, used briefly in memory for rate limits, and kept
                 by our hosting and update providers in their own logs.
               </li>
@@ -69,7 +78,7 @@ export default function PrivacyPage() {
                 Password Vault contents. They are encrypted on your phone only;
                 we can&apos;t read or recover them.
               </li>
-              <li>Your contacts, location, SMS or advertising ID.</li>
+              <li>Your location, SMS or advertising ID.</li>
               <li>There are no ads, and we never sell your data.</li>
             </ul>
           ),
