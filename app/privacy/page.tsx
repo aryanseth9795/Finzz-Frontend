@@ -108,6 +108,11 @@ export default function PrivacyPage() {
                 Expo (app updates and push notifications) and Google Firebase
                 Cloud Messaging (notification delivery).
               </li>
+              <li>
+                Anyone who has your phone number can see your Finzz name and
+                photo, by searching for your number or by checking their
+                contacts.
+              </li>
               <li>Authorities, when the law requires it.</li>
             </ul>
           ),
