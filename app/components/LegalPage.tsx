@@ -9,10 +9,13 @@ export default function LegalPage({
   title,
   sections,
   intro,
+  updated = LEGAL_UPDATED,
 }: {
   title: string;
   sections: LegalSection[];
   intro?: ReactNode;
+  /** "Last updated" date; defaults to the shared legal date. */
+  updated?: string;
 }) {
   return (
     <div className="min-h-screen bg-white">
@@ -23,7 +26,7 @@ export default function LegalPage({
             {title}
           </h1>
           <p className="mt-2 text-sm text-muted">
-            Last updated: {LEGAL_UPDATED}
+            Last updated: {updated}
           </p>
           {intro && (
             <div className="mt-6 space-y-4 [&_a]:text-brand-to [&_a]:underline [&_a]:underline-offset-2 [&_a]:rounded-sm [&_a]:focus-visible:outline-2 [&_a]:focus-visible:outline-offset-2 [&_a]:focus-visible:outline-brand-to">
